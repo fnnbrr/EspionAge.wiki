@@ -10,6 +10,10 @@
 
 * Attach the interactable script to your game object. Your interactable script should inherit from `Interactable.cs` and override `OnInteract()`. Make sure `OnInteractEnd?.Invoke(this);` is in your override function or just call base.OnInteract() as this is needed to signal subscribers that this interactable has been interacted with. 
 
+* Attach the canvas animator and canvas rect transform to the script of your interactable 
+<img width="314" alt="Screen Shot 2020-02-02 at 11 29 55 AM" src="https://user-images.githubusercontent.com/28247345/73611415-a8189c80-45af-11ea-90be-e3b3570518c6.png">
+
+
 * `Interactable.cs` handles: 
 
   * Showing/Hiding of the Interact UI
