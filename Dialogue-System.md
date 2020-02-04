@@ -4,6 +4,7 @@
    - SpeakerUI: script connected to player/NPC, so that positioning of the textbox is correct 
    - DialogueInteractable: script connected to NPC/interactable to trigger conversation 
 
+(Could be possible to merge SpeakerUI with DialogueInteractable, but maybe it's better to keep the logic separate?)
 ### Prefabs
 * SpeechBubble: holds the text, SpeakerUI and TextSizer scripts that allows the bubble to be dynamic and follow the player
 
